@@ -54,7 +54,6 @@
       tailnet-dns
       dashboard
       zellij-web
-      site
       habits
 
       # Host-specific

@@ -10,11 +10,6 @@ in {
       openFirewall = true;
 
       virtualHosts = {
-        ${domain} = {
-          serverAliases = ["www.${domain}"];
-          extraConfig = proxy 8090;
-        };
-
         "milo.${domain}".extraConfig = ''
           redir https://files.${domain}/Pictures/Art/creations/more_skittles_more_leetcode.jpg
         '';
