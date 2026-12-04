@@ -17,8 +17,8 @@
           enableZshIntegration = true;
 
           defaultCommand = "fd --type f --hidden --strip-cwd-prefix";
-          fileWidgetCommand = "fd --type f --hidden --strip-cwd-prefix";
-          fileWidgetOptions = ["--preview '${previewCmd}'"];
+          fileWidget.command = "fd --type f --hidden --strip-cwd-prefix";
+          fileWidget.options = ["--preview '${previewCmd}'"];
 
           colors = lib.mkForce {
             "fg+" = accent;

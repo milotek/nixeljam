@@ -17,10 +17,6 @@
       user = config.nixeljam.username;
     };
 
-    # Needed so the LUKS passphrase entered at boot is cached in the kernel
-    # keyring, where pam_fde_boot_pw can retrieve it (see below).
-    boot.initrd.systemd.enable = true;
-
     security.pam.services.greetd.rules.session.fde_boot_pw = {
       order = 12550; # kwallet=12500, gnome_keyring=12600: must run in between
       control = "optional";
