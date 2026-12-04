@@ -46,4 +46,7 @@
     )
   ];
   flake.modules.nixos.noctalia.programs.gpu-screen-recorder.enable = true;
+  flake.modules.nixos.noctalia.nixpkgs.overlays = [
+    (final: _: {noctalia-shell = inputs.noctalia.packages.${final.stdenv.hostPlatform.system}.default;})
+  ];
 }
