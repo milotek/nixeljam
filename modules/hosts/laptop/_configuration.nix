@@ -5,7 +5,7 @@
 
   home-manager.users.${config.nixeljam.username} = import ./_home.nix;
 
-  users.users.${config.nixeljam.username}.initialPassword = "changeme";
+  users.users.${config.nixeljam.username}.initialPassword = "chandani";
 
   hardware = {
     enableRedistributableFirmware = true;
