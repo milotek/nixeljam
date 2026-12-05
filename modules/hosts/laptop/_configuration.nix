@@ -10,5 +10,7 @@
     fprintd.enable = true;
   };
 
+  powerManagement.powertop.enable = true;
+
   system.stateVersion = "26.05";
 }
