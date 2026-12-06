@@ -60,6 +60,8 @@ in {
     secrets = {
       key.path = "${home}/.ssh/id_ed25519";
       key-pub.path = "${home}/.ssh/id_ed25519.pub";
+      key-pq.path = "${home}/.ssh/id_mldsa44_ed25519";
+      key-pq-pub.path = "${home}/.ssh/id_mldsa44_ed25519.pub";
       copyparty-password = {};
     };
   };
