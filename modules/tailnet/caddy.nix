@@ -8,6 +8,7 @@ in {
     services.caddy = {
       enable = true;
       openFirewall = true;
+      globalConfig = "key_type p384";
 
       virtualHosts = {
         "milo.${domain}".extraConfig = ''
