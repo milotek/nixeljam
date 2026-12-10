@@ -14,7 +14,7 @@ in {
   }: let
     root = config.nixeljam.media;
     username = config.nixeljam.username;
-    accounts = ["guest" "friend" "bros" username];
+    accounts = ["guest" "friend" "bros" "slop" username];
 
     copyparty =
       inputs.copyparty-midi.packages.${pkgs.stdenv.hostPlatform.system}.copyparty-unstable-full.override
@@ -60,6 +60,13 @@ in {
           rwmd: bros
           A: ${username}
 
+      [/Assets]
+        ${root}/Assets
+        accs:
+          r: slop
+          rwmd: bros
+          A: ${username}
+
       [/Music/Songs/Singles]
         ${root}/Music/Songs/Singles
         accs:
@@ -93,6 +100,7 @@ in {
     systemd.tmpfiles.rules = [
       "d ${root} 0755 copyparty copyparty - -"
       "d ${root}/Downloads 0755 copyparty copyparty - -"
+      "d ${root}/Assets 0755 copyparty copyparty - -"
     ];
 
     systemd.services.copyparty = {
