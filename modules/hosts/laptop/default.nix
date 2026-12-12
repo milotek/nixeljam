@@ -55,7 +55,6 @@
       spotify
       obs-studio
       krita
-      krita
 
       tui
       ai
