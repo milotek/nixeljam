@@ -1,4 +1,4 @@
-# Krita: painting and drawing, with pen pressure
+# Krita: painting and drawing
 {aspects, ...}: {
   flake.modules.nixos.krita = {
     imports = [aspects.home-manager];
