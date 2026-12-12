@@ -54,6 +54,7 @@
       discord
       spotify
       obs-studio
+      krita
 
       tui
       ai
