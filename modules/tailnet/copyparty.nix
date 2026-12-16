@@ -63,7 +63,7 @@ in {
       [/Assets]
         ${root}/Assets
         accs:
-          r: slop
+          rwmd: slop
           rwmd: bros
           A: ${username}
 
