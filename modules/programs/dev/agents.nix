@@ -10,6 +10,10 @@
       directories = [".claude"];
       files = [".claude.json"];
     };
+    agy = {
+      package = "antigravity-cli";
+      directories = [".gemini"];
+    };
     codex = {
       package = "codex";
       directories = [".codex"];
@@ -21,10 +25,6 @@
     pi = {
       package = "pi";
       directories = [".pi"];
-    };
-    agy = {
-      package = "antigravity-cli";
-      directories = [".gemini"];
     };
   };
 in {
