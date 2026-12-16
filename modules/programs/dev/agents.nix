@@ -9,7 +9,7 @@
       package = "claude-code";
       directories = [".claude"];
       files = [".claude.json"];
-      context = lib.concatMapStringsSep "\n" builtins.readFile [./ai/AGENTS.md ./ai/nixos-rebuilds.md];
+      context = ./ai/AGENTS.md;
     };
     codex = {
       package = "codex";
