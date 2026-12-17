@@ -1,4 +1,3 @@
-```markdown
 # Milo's opinions
 
 My standing defaults on tech, tools, and how software should be built.
@@ -84,4 +83,3 @@ Read this before making a technical call with more than one reasonable answer, s
 - Only write standalone docs for what the code can't say itself: decisions, migrations, and manual procedures.
 - Prefer running and testing the real thing end-to-end over unit tests full of mocks on glue code.
 - Never report something as working unless you actually ran it, and still read the diff carefully - passing tests don't catch code that solves the wrong problem.
-```
