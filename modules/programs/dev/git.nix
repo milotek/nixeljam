@@ -33,6 +33,7 @@
             gh.enable = true;
             git = {
               enable = true;
+              lfs.enable = true;
               ignores = [
                 ".cache/"
                 ".DS_Store"
@@ -49,6 +50,8 @@
                 "docs/superpowers/"
               ];
               settings = {
+                # tek.rip's Git LFS store; `git credential approve` keeps a machine's token for it
+                credential."https://git.tek.rip".helper = "store";
                 user.name = osConfig.nixeljam.git.name;
                 user.email = osConfig.nixeljam.git.email;
                 init.defaultBranch = "main";
