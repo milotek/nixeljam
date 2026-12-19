@@ -24,9 +24,6 @@ in {
       aspects.secrets
     ];
 
-    # Without resolved, tailscaled takes over all of resolv.conf
-    services.resolved.enable = true;
-
     users.users.${username}.openssh.authorizedKeys.keys = [tailnet.key];
 
     sops.secrets.ssh-key = {
