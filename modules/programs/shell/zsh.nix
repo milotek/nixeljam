@@ -142,7 +142,7 @@
                 fi
 
                 if (( ''${#rest} || ! ''${#imgs} )); then
-                  bat --theme=base16 --color=always --paging=never --tabs=2 --wrap=never --plain "''${rest[@]}"
+                  bat --theme=base16 --paging=never --tabs=2 --wrap=never --plain "''${rest[@]}"
                 fi
               }
 
