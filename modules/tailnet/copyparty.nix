@@ -23,7 +23,7 @@ in {
     # Hermes watches this tag to announce what friends drop into Downloads
     uploadLog = pkgs.writeShellScript "copyparty-upload-log" ''
       IFS=$'\t' read -r user vp sz < <(${lib.getExe pkgs.jq} -r '[.user, .vp, .sz] | @tsv' <<<"$1")
-      [[ $user != ${username} && $vp == Downloads/* ]] || exit 0
+      [[ $user != ${username} && $user != slop && $vp == Downloads/* ]] || exit 0
       ${pkgs.util-linux}/bin/logger -t copyparty-upload "user=$user path=$vp size=$sz"
     '';
 
@@ -56,7 +56,7 @@ in {
         accs:
           g: *
           r: guest
-          rwm: friend
+          rwm: friend, slop
           rwmd: bros
           A: ${username}
 
