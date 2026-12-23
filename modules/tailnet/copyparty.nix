@@ -60,14 +60,16 @@ in {
           rwmd: bros
           A: ${username}
 
-      # tek.rip build publishers replace their README and prune old builds here
+      # tek.rip build publishers replace their README and prune old builds here,
+      # and rclone only finds their dotfile staging when the account may see dotfiles
       [/Downloads/tekripshit]
         ${root}/Downloads/tekripshit
         accs:
           g: *
           r: guest
           rwm: friend
-          rwmd: slop, bros
+          rwmd.: slop
+          rwmd: bros
           A: ${username}
 
       [/Assets]
