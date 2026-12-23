@@ -60,6 +60,18 @@ in {
           rwmd: bros
           A: ${username}
 
+      # tek.rip build publishers replace their README and prune old builds here,
+      # and rclone only finds their dotfile staging when the account may see dotfiles
+      [/Downloads/tekripshit]
+        ${root}/Downloads/tekripshit
+        accs:
+          g: *
+          r: guest
+          rwm: friend
+          rwmd.: slop
+          rwmd: bros
+          A: ${username}
+
       [/Assets]
         ${root}/Assets
         accs:
@@ -100,6 +112,7 @@ in {
     systemd.tmpfiles.rules = [
       "d ${root} 0755 copyparty copyparty - -"
       "d ${root}/Downloads 0755 copyparty copyparty - -"
+      "d ${root}/Downloads/tekripshit 0755 copyparty copyparty - -"
       "d ${root}/Assets 0755 copyparty copyparty - -"
     ];
 
