@@ -1,5 +1,5 @@
-# swayidle handles idle management: lock the screen, turn the display off, and
-# suspend after periods of inactivity. noctalia's idle inhibitor pauses it.
+# swayidle handles idle management: lock the screen and turn the display off
+# after periods of inactivity. noctalia's idle inhibitor pauses it.
 {
   flake.modules.nixos.desktop.home-manager.sharedModules = [
     (
@@ -20,10 +20,6 @@
             {
               timeout = 720; # 12 min → screen off
               command = "${osConfig.programs.niri.package}/bin/niri msg action power-off-monitors";
-            }
-            {
-              timeout = 1800; # 30 min → suspend
-              command = "${pkgs.systemd}/bin/systemctl suspend";
             }
           ];
           events = {
