@@ -17,7 +17,7 @@
       dbus = {
         implementation = "broker";
         packages = with pkgs; [
-          gcr
+          gcr_3
           gnome-settings-daemon
         ];
       };

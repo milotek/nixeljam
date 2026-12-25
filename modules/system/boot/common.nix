@@ -26,7 +26,6 @@
         "boot.shell_on_fail"
       ];
       consoleLogLevel = 0;
-      initrd.verbose = false;
     };
 
     # To avoid systemd services hanging on shutdown

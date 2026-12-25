@@ -13,8 +13,8 @@ in {
     # resolved already holds port 53 on localhost
     services.adguardhome = {
       enable = true;
-      host = address;
       settings = {
+        http.address = "${address}:3000";
         dns = {
           bind_hosts = [address];
           upstream_dns = ["https://1.1.1.1/dns-query"];
