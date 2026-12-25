@@ -9,6 +9,8 @@
 
   home-manager.users.${config.nixeljam.username} = import ./_home.nix;
 
+  systemd.targets = lib.genAttrs ["sleep" "suspend" "hibernate" "hybrid-sleep" "suspend-then-hibernate"] (_: {enable = false;});
+
   hardware.nvidia = {
     powerManagement.finegrained = lib.mkForce false;
     prime.offload = {
